@@ -56,7 +56,13 @@ print ("=========================")
 # Ejercicio 4: Recorre la lista "notas" y encuentra la nota 
 # más alta SIN usar la función max()
 notas = [3.5, 4.2, 2.8, 4.8, 3.9]
+nota_mayor = notas[0]
 
+for nota in notas:
+    if nota > nota_mayor:
+        nota_mayor = nota
+
+print("La nota más alta es:", nota_mayor)
 
 # Ejercicio 5: Crea una nueva lista "dobles" que contenga cada 
 # número de "numeros_base" multiplicado por 2
